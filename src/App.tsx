@@ -92,7 +92,7 @@ function App() {
           name={primaryName(selectedPlant.commonName[lang])}
           scientificName={selectedPlant.scientificName}
           image={assetPath(selectedPlant.image)}
-          seal={assetPath('/kfu-logo.svg')}
+          seal={assetPath('/kfu-logo.png')}
           leaving={intro === 'leaving'}
           onLeave={leaveIntro}
           onDone={endIntro}
@@ -138,7 +138,7 @@ function SiteHeader({
   return (
     <header className="site-header">
       <a href={appPath('/')} className="brand" aria-label={t.home}>
-        <img className="brand-seal" src={assetPath('/kfu-logo.svg')} alt={t.university} />
+        <img className="brand-seal" src={assetPath('/kfu-logo.png')} alt={t.university} />
         <span className="brand-text">
           <strong>{t.university}</strong>
           <small>{t.brand}</small>
@@ -316,7 +316,7 @@ function SiteFooter({ lang }: { lang: Lang }) {
 
   return (
     <footer className="site-footer">
-      <img className="footer-seal" src={assetPath('/kfu-logo.svg')} alt={t.university} />
+      <img className="footer-seal" src={assetPath('/kfu-logo.png')} alt={t.university} />
       <div className="footer-credits">
         <p className="credit">
           <span>{t.preparedBy}</span>
